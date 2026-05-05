@@ -24,7 +24,7 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Social</h4>
             <a
-              href="https://github.com/Priyabrata-Goze"
+              href="https://github.com/gozepriyabrata-hash"
               target="_blank"
               data-cursor="disable"
               className="contact-social"
@@ -32,7 +32,7 @@ const Contact = () => {
               Github <MdArrowOutward />
             </a>
             <a
-              href="https://linkedin.com/in/priyabrata-goze"
+              href="https://www.linkedin.com/in/priyabrata-goze-42b8b6381/"
               target="_blank"
               data-cursor="disable"
               className="contact-social"
@@ -40,7 +40,7 @@ const Contact = () => {
               Linkedin <MdArrowOutward />
             </a>
             <a
-              href="https://leetcode.com/Priyabrata-Goze"
+              href="https://leetcode.com/u/vLJ5aKxO99/"
               target="_blank"
               data-cursor="disable"
               className="contact-social"
@@ -48,7 +48,7 @@ const Contact = () => {
               LeetCode <MdArrowOutward />
             </a>
             <a
-              href="https://www.codechef.com/users/priyabrata"
+              href="https://www.codechef.com/users/priyabratap25"
               target="_blank"
               data-cursor="disable"
               className="contact-social"
