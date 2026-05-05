@@ -21,6 +21,21 @@ const imageUrls = [
   "/images/mysql.webp",
   "/images/typescript.webp",
   "/images/javascript.webp",
+  "/images/python.png",
+  "/images/golang.png",
+  "/images/typescript2.png",
+  "/images/html5.png",
+  "/images/css3.png",
+  "/images/vuejs.png",
+  "/images/numpy.png",
+  "/images/pandas.png",
+  "/images/matplotlib.png",
+  "/images/seaborn.png",
+  "/images/figma.png",
+  "/images/canva.png",
+  "/images/tailwind.png",
+  "/images/github.png",
+  "/images/postman.png",
 ];
 const textures = imageUrls.map((url) => textureLoader.load(url));
 
@@ -203,7 +218,7 @@ const TechStack = () => {
           environmentIntensity={0.5}
           environmentRotation={[0, 4, 2]}
         />
-        <EffectComposer enableNormalPass={false}>
+        <EffectComposer multisampling={0} enableNormalPass={false}>
           <N8AO color="#0f002c" aoRadius={2} intensity={1.15} />
         </EffectComposer>
       </Canvas>
